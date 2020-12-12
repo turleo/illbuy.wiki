@@ -13,7 +13,7 @@ Example message:
 ```
 
 ## type
-`type` is a field, that describes message type ([here all types](Home.md))
+`type` is a field, that describes message type ([here all types](WebsocketTypes))
 
 ## arguments
 Another arguments, different for every message type
