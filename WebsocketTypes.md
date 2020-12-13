@@ -4,6 +4,30 @@
 
 ## types
 
-- [new](new)
-- [new_item](new_item)
-- [change_list](change_list)
+### change_list
+
+Change opened list and recirve updates of another list
+
+#### arguments
+##### id
+Integer
+another list id
+
+### new
+
+Command, that creates new list
+
+#### arguments
+##### name 
+String
+New list name
+
+### new_item
+
+Adds item to opened list
+
+#### arguments
+##### name
+String
+
+Item name
