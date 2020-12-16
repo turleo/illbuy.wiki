@@ -4,6 +4,10 @@
 
 ## types
 
+### get_lists
+
+Sends current user's lists
+
 ### change_list
 
 Change opened list and recirve updates of another list
